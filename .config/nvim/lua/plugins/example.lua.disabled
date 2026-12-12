@@ -1,0 +1,9 @@
+-- Example plugin spec. Rename to example.lua (drop ".disabled") to activate,
+-- or use it as a template for new files in this directory.
+return {
+	{
+		"nvim-lualine/lualine.nvim", -- status line
+		dependencies = { "nvim-tree/nvim-web-devicons" },
+		opts = {}, -- shorthand for: config = function() require("lualine").setup({}) end
+	},
+}
